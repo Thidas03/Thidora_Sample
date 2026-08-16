@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wedding-bg: #FAF6EE;       /* Ivory/cream base background */
+  --color-wedding-accent: #D4AF37;   /* Gold accent color */
+  --color-wedding-burgundy: #4A0C13;  /* Deep burgundy/wine red secondary color */
+  --color-wedding-emerald: var(--color-wedding-burgundy); /* Alias for seamless global transition */
+  --color-wedding-dark: #1e293b;     /* Slate-800 for dark text */
+  --color-wedding-gold: #C5A880;     /* Soft gold */
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: Inter, system-ui, -apple-system, sans-serif;
+}
+
+@utility wedding-card {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    border-color: rgba(212, 175, 55, 0.3);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+}
+
+@utility btn-gold {
+  background-color: var(--color-wedding-accent);
+  color: white;
+  font-weight: 500;
+  padding: 0.625rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  
+  &:hover {
+    background-color: rgba(212, 175, 55, 0.9);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+@utility btn-emerald {
+  background-color: var(--color-wedding-emerald);
+  color: white;
+  font-weight: 500;
+  padding: 0.625rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  
+  &:hover {
+    background-color: rgba(74, 12, 19, 0.9);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--color-wedding-bg);
+  color: var(--color-wedding-dark);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
