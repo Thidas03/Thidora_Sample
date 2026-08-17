@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { weddingData } from "../data/weddingData";
 
 export default function Footer() {
@@ -19,12 +20,12 @@ export default function Footer() {
         </p>
 
         <div className="pt-4 border-t border-white/5 mt-4">
-          <a 
-            href="/coordinator" 
+          <Link 
+            to="/coordinator" 
             className="text-[9px] uppercase tracking-[0.2em] text-white/30 hover:text-wedding-accent transition-colors font-bold"
           >
             Coordinator
-          </a>
+          </Link>
         </div>
       </div>
     </footer>

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 
 export default function CoordinatorLogin() {
   const [passcode, setPasscode] = useState("");
@@ -80,12 +80,12 @@ export default function CoordinatorLogin() {
         </form>
 
         <div className="pt-4 border-t border-wedding-accent/10">
-          <a
-            href="/"
+          <Link
+            to="/"
             className="text-[10px] uppercase tracking-widest text-wedding-dark/50 hover:text-wedding-burgundy transition-colors font-bold"
           >
             ← Back to Invitation
-          </a>
+          </Link>
         </div>
       </div>
     </div>
